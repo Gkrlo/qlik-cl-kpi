@@ -1,5 +1,7 @@
-# Climber KPI
-> The Climber KPI is fully responsive and works for all screen sizes. Features include background trends for both actual and target, navigation and tooltip on hover to show values. Colors are completely flexible but have good standard settings to allow quick and easy creation of nice looking KPIs. 
+# Gkrlo Climber KPI
+> The Gkrlo Climber KPI is fully responsive and works for all screen sizes. Features include background trends for both actual and target, navigation and tooltip on hover to show values. Colors are completely flexible but have good standard settings to allow quick and easy creation of nice looking KPIs.
+
+✅ **Updated for Qlik Sense November 2022+** 
 
 ## Purpose and Description
 The Climber KPI extension brings a clear presentation of KPIs including trendlines and navigation from your dashboard to details on other sheets. Getting started is extremely quick when using Master Items.  
@@ -29,7 +31,7 @@ To get started (after installation) add one or two measures. To get the trendlin
 
 1. Download the latest version
 2. Qlik Sense Desktop
-	* To install, copy all files in the .zip file to folder "C:\Users\\%Username%\Documents\Qlik\Sense\Extensions\cl-kpi"
+	* To install, copy all files in the .zip file to folder "C:\Users\\%Username%\Documents\Qlik\Sense\Extensions\gkrlo-cl-kpi"
 3. Qlik Sense Server
 	* See instructions [how to import an extension on Qlik Sense Server](http://help.qlik.com/en-US/sense/3.2/Subsystems/ManagementConsole/Content/import-extensions.htm)
 
